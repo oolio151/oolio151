@@ -4,7 +4,7 @@
 
 <ul>
   <li>comp eng @ umd college park</li>
-  <li>interested in robotics</li>
+  <li>interested in embedded</li>
   <li>
     experience with:
     <ul>
